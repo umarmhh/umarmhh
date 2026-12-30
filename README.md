@@ -13,11 +13,11 @@ Internships and junior tech jobs in Spain. A Python collector reads the job page
 
 Built with Python, TypeScript, Next.js, PostgreSQL and GitHub Actions.
 
-### [edge.](https://edge-journal-swart.vercel.app)
+### [edge.](https://edge-journal-demo.vercel.app)
 
 A trading journal, now in free beta. It saves MetaTrader 5 trades automatically and can close the ones that break your own rules.
 
-<a href="https://edge-journal-swart.vercel.app"><img src="edge.svg" alt="edge.: results, equity curve and calendar, with sample data" width="100%"></a>
+<a href="https://edge-journal-demo.vercel.app"><img src="edge.svg" alt="edge.: results, equity curve and calendar, with sample data" width="100%"></a>
 
 Built with Next.js, PostgreSQL and Supabase.
 
