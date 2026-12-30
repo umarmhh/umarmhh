@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-  <img src="header-light.svg" alt="Umar Bashir, Computer Engineering student at UPC, Barcelona. Looking for an internship." width="100%">
+  <img src="header-light.svg" alt="Umar, Computer Engineering student at UPC, Barcelona" width="100%">
 </picture>
 
 I like to explore, build things and learn new technologies. These are the projects I'm working on. The code is private for now, but the first two are online.
