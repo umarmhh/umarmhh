@@ -5,11 +5,11 @@
 
 I like to explore, build things and learn new technologies. These are the projects I'm working on. The code is private for now, but the first two are online.
 
-### [Junior Tech España](https://jobfinder-ecru-two.vercel.app)
+### [nivel1](https://nivel1-tech.vercel.app)
 
 Internships and junior tech jobs in Spain. A Python collector reads the job pages of 100+ companies every day and finds new, changed and closed offers.
 
-<a href="https://jobfinder-ecru-two.vercel.app"><img src="junior-tech.svg" alt="Junior Tech España: search, offers by profile and most requested technologies" width="100%"></a>
+<a href="https://nivel1-tech.vercel.app"><img src="nivel1.svg" alt="nivel1: search, offers by profile and most requested technologies" width="100%"></a>
 
 Built with Python, TypeScript, Next.js, PostgreSQL and GitHub Actions.
 
